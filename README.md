@@ -169,7 +169,7 @@ Full report available: [`MTI_Voice_Analysis_Report.pdf`](MTI_Voice_Analysis_Repo
 
 ## 🤝 Acknowledgements
 
-This research was conducted in collaboration with my professor at [Your University Name].  
+This research was conducted in collaboration with professor at Abdul Kalam Technical University .  
 Methodology inspired by: Mahmood et al. (2011) — *Acoustic Analysis of /θ/ and /ð/ Sounds in Pakistani English*
 
 ---
@@ -178,6 +178,7 @@ Methodology inspired by: Mahmood et al. (2011) — *Acoustic Analysis of /θ/ an
 
 **Rachit Sharma**  
 B.Tech CSE 
+https://www.linkedin.com/in/rachitsharma14
 
 
 ---
