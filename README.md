@@ -88,7 +88,7 @@ indian-english-acoustic-analysis/
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/yourusername/indian-english-acoustic-analysis.git
+git clone https://github.com/rachit140/Indian-English-acoustic-analysis
 cd indian-english-acoustic-analysis
 ```
 
@@ -176,10 +176,9 @@ Methodology inspired by: Mahmood et al. (2011) — *Acoustic Analysis of /θ/ an
 
 ## 📬 Contact
 
-**Rounak**  
-B.Tech CSE (AI/ML & Data Science)  
-[Your University]  
-[Your LinkedIn] | [Your Email]
+**Rachit Sharma**  
+B.Tech CSE 
+
 
 ---
 
