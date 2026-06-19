@@ -1,0 +1,6 @@
+student_id,board,thanks_pre_duration,thanks_pre_cog,thanks_post_duration,thanks_post_cog,there_pre_duration,there_pre_cog,there_post_duration,there_post_cog
+S001,CBSE,120.0,1023.5,120.0,1198.2,120.0,1312.4,120.0,1289.6
+S002,CBSE,120.0,987.3,120.0,1102.8,120.0,1198.7,120.0,1245.3
+S003,ISC,120.0,1654.2,120.0,2102.5,120.0,1089.4,120.0,1543.2
+S004,ISC,120.0,1823.1,120.0,2398.7,120.0,1243.8,120.0,987.6
+S005,State,120.0,756.4,120.0,1398.2,120.0,398.7,120.0,1489.3
